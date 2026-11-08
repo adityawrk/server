@@ -10,7 +10,9 @@ declare(strict_types=1);
 
 namespace Test\Http\Client;
 
+use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
+use GuzzleHttp\Psr7\Uri;
 use OC\Http\Client\Client;
 use OC\Security\CertificateManager;
 use OCP\Http\Client\LocalServerException;
